@@ -17,7 +17,8 @@ We apologize for this situation. The original [repository](https://github.com/ac
 
 If you still wish to use it, you can temporarily use this repository. This repository will no longer provide releases or tags.
 
-Please use `commit`. Like: `uses: actions-cool/`
+Please use `commit`. Like: `uses: actions-cool/
+maintain-one-comment-backup@fbbc22ad1809c1bcf46f19b58397b6254773588c`
 
 ## Preview
 - Issue: https://github.com/actions-cool/maintain-one-comment/issues/1
